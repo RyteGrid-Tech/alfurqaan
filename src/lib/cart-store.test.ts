@@ -10,13 +10,13 @@ import {
 
 describe("Cart Store Logic", () => {
   it("retrieves the correct price for print and ebook formats", () => {
-    // Muslim Prayers: print = 11999, ebook = 6000
-    expect(getPriceForFormat("muslim-prayers-everyday-success", "print")).toBe(11999);
-    expect(getPriceForFormat("muslim-prayers-everyday-success", "ebook")).toBe(6000);
+    // Muslim Prayers: print = 12000, ebook = 8000
+    expect(getPriceForFormat("muslim-prayers-everyday-success", "print")).toBe(12000);
+    expect(getPriceForFormat("muslim-prayers-everyday-success", "ebook")).toBe(8000);
 
-    // Path to Paradise: print = 2500, ebook = 2500
-    expect(getPriceForFormat("path-to-paradise", "print")).toBe(2500);
-    expect(getPriceForFormat("path-to-paradise", "ebook")).toBe(2500);
+    // Path to Paradise: print = 4500, ebook = 4500
+    expect(getPriceForFormat("path-to-paradise", "print")).toBe(4500);
+    expect(getPriceForFormat("path-to-paradise", "ebook")).toBe(4500);
   });
 
   it("adds items to an empty cart correctly", () => {
@@ -26,7 +26,7 @@ describe("Cart Store Logic", () => {
     expect(updated[0].bookId).toBe("path-to-paradise");
     expect(updated[0].format).toBe("ebook");
     expect(updated[0].qty).toBe(2);
-    expect(updated[0].price).toBe(2500);
+    expect(updated[0].price).toBe(4500);
   });
 
   it("increments quantity when adding an identical book and format", () => {
@@ -41,23 +41,23 @@ describe("Cart Store Logic", () => {
     items = addCartItem(items, "muslim-prayers-everyday-success", "ebook", 1);
     expect(items.length).toBe(2);
     expect(items[0].format).toBe("print");
-    expect(items[0].price).toBe(11999);
+    expect(items[0].price).toBe(12000);
     expect(items[1].format).toBe("ebook");
-    expect(items[1].price).toBe(6000);
+    expect(items[1].price).toBe(8000);
   });
 
   it("calculates totals accurately", () => {
     const items: CartItem[] = [
-      { bookId: "path-to-paradise", format: "print", price: 2500, qty: 2 }, // 5000
-      { bookId: "muslim-prayers-everyday-success", format: "ebook", price: 6000, qty: 1 }, // 6000
+      { bookId: "path-to-paradise", format: "print", price: 4500, qty: 2 }, // 9000
+      { bookId: "muslim-prayers-everyday-success", format: "ebook", price: 8000, qty: 1 }, // 8000
     ];
     const { totalCount, totalPrice } = calculateCartTotals(items);
     expect(totalCount).toBe(3);
-    expect(totalPrice).toBe(11000);
+    expect(totalPrice).toBe(17000);
   });
 
   it("updates quantity and removes item when quantity reaches zero", () => {
-    let items: CartItem[] = [{ bookId: "path-to-paradise", format: "print", price: 2500, qty: 2 }];
+    let items: CartItem[] = [{ bookId: "path-to-paradise", format: "print", price: 4500, qty: 2 }];
     items = updateCartItemQty(items, "path-to-paradise", "print", 5);
     expect(items[0].qty).toBe(5);
 

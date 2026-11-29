@@ -32,14 +32,14 @@ The bookstore features 8 foundational titles across diverse genres:
 
 | #   | Title                                                                | Category                   | Formats                     | Current Price (NGN)            |
 | --- | -------------------------------------------------------------------- | -------------------------- | --------------------------- | ------------------------------ |
-| 1   | **A Modern Introduction to Islam**                                   | Basics of Islam            | Ebook & Print               | ₦2,500                         |
-| 2   | **Muslim Prayers for Everyday Success**                              | Du'a & Prayers             | Ebook & Hand-finished Print | Ebook: ₦6,000 / Print: ₦11,999 |
-| 3   | **Islam and Christianity: Why the Conflict?**                        | Comparative Religion       | Ebook & Print               | ₦2,500                         |
-| 4   | **A Book of Qur'anic Parables**                                      | Qur'an Study               | Ebook & Print               | ₦3,500                         |
-| 5   | **A Critique of Dr. Adekilekun Tijani's Handbook on the Tijaniyyah** | Aqidah                     | Ebook & Print               | ₦3,000                         |
-| 6   | **What is Sunnah? What is Bid'ah?**                                  | Sunnah & Bid'ah            | Ebook & Print               | ₦2,500                         |
-| 7   | **Path to Paradise**                                                 | Afterlife / Eschatology    | Ebook & Print               | ₦2,500                         |
-| 8   | **Islamic Ideology: Path to Democratic Socialism in Nigeria**        | Islamic Thought & Politics | Ebook & Print               | ₦2,500                         |
+| 1   | **A Modern Introduction to Islam**                                   | Basics of Islam            | Ebook & Print               | ₦4,500                         |
+| 2   | **Muslim Prayers for Everyday Success**                              | Du'a & Prayers             | Ebook & Hand-finished Print | Ebook: ₦8,000 / Print: ₦12,000 |
+| 3   | **Islam and Christianity: Why the Conflict?**                        | Comparative Religion       | Ebook & Print               | ₦4,500                         |
+| 4   | **A Book of Qur'anic Parables**                                      | Qur'an Study               | Ebook & Print               | ₦5,500                         |
+| 5   | **A Critique of Dr. Adekilekun Tijani's Handbook on the Tijaniyyah** | Aqidah                     | Ebook & Print               | ₦5,000                         |
+| 6   | **What is Sunnah? What is Bid'ah?**                                  | Sunnah & Bid'ah            | Ebook & Print               | ₦4,500                         |
+| 7   | **Path to Paradise**                                                 | Afterlife / Eschatology    | Ebook & Print               | ₦4,500                         |
+| 8   | **Islamic Ideology: Path to Democratic Socialism in Nigeria**        | Islamic Thought & Politics | Ebook & Print               | ₦4,500                         |
 
 ### Multi-Channel Distribution Architecture
 

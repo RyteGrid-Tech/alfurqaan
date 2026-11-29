@@ -37,9 +37,9 @@ describe("Books Data Model", () => {
   });
 
   it("should format prices correctly with Nigerian Naira symbol", () => {
-    expect(formatPrice(2500)).toBe("₦2,500");
-    expect(formatPrice(11999)).toBe("₦11,999");
-    expect(formatPrice(6000)).toBe("₦6,000");
+    expect(formatPrice(4500)).toBe("₦4,500");
+    expect(formatPrice(12000)).toBe("₦12,000");
+    expect(formatPrice(8000)).toBe("₦8,000");
   });
 
   it("should retrieve book by id or slug", () => {
